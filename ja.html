@@ -61,7 +61,7 @@ nav.main a:hover{color:var(--sage)}
 .ico{width:34px;height:34px;border-radius:10px;display:flex;align-items:center;justify-content:center;flex:none}
 #steps{grid-template-columns:repeat(5,minmax(0,1fr))}
 @media(max-width:960px){#steps{grid-template-columns:repeat(2,minmax(0,1fr))}nav.main{display:none}.split,.g2{grid-template-columns:minmax(0,1fr)!important}.g3,.g4{grid-template-columns:repeat(2,minmax(0,1fr))}section{padding:80px 0}h2{font-size:32px}.hero h1{font-size:40px!important}}
-@media(max-width:560px){#steps{grid-template-columns:minmax(0,1fr)}.wrap{padding:0 18px}.logo span{display:none}.g3,.g4{grid-template-columns:minmax(0,1fr)}.trust{grid-template-columns:repeat(2,minmax(0,1fr))!important}.hero h1{font-size:32px!important}h2{font-size:27px}.menu-row{grid-template-columns:34px minmax(0,1fr) auto;gap:12px}.menu-row .btn{display:none}.price{font-size:21px}.lang a{padding:6px 6px}}
+@media(max-width:560px){.heroimg{padding:0 0 70px 0!important}.float-r{display:none}#steps{grid-template-columns:minmax(0,1fr)}.wrap{padding:0 18px}.logo span{display:none}.g3,.g4{grid-template-columns:minmax(0,1fr)}.trust{grid-template-columns:repeat(2,minmax(0,1fr))!important}.hero h1{font-size:32px!important}h2{font-size:27px}.menu-row{grid-template-columns:34px minmax(0,1fr) auto;gap:12px}.menu-row .btn{display:none}.price{font-size:21px}.lang a{padding:6px 6px}}
 </style>
 </head>
 <body>
@@ -76,34 +76,32 @@ nav.main a:hover{color:var(--sage)}
 </div>
 </header>
 
-<!-- HERO: results first -->
-<section id="top" class="hero" style="padding:64px 0 90px;background:linear-gradient(180deg,#F4F1EA 0%,var(--bg) 100%)">
-<div class="wrap split" style="display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:60px;align-items:center">
+<!-- HERO -->
+<section id="top" class="hero" style="padding:64px 0 96px;background:linear-gradient(180deg,#F2EFE7 0%,var(--bg) 100%)">
+<div class="wrap split" style="display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px;align-items:center">
 <div style="display:flex;flex-direction:column;gap:24px">
 <span class="eyebrow">Gangnam Station · Exit 10</span>
-<h1 style="font-size:54px;line-height:1.22">変化は自然なほど、<br>見る価値がある。<br><span class="serif" style="font-style:italic;color:var(--sage);font-size:.92em">まず結果を見てから、決める。</span></h1>
-<p class="lead" style="margin:0;max-width:470px">こちらは院長の実際の症例です。写真中央のハンドルをドラッグして施術前後を比べてみてください。フィラー・リフトアップ・肌治療は、診察から施術までヤン・ジェヨン院長本人が担当します。</p>
-<div style="display:flex;gap:12px;flex-wrap:wrap"><a href="#contact" class="btn btn-p">無料カウンセリングを予約 →</a><a href="#results" class="btn btn-o">症例をもっと見る</a></div>
+<h1 style="font-size:54px;line-height:1.22">変化は自然なほど、<br>見る価値がある。<br><span class="serif" style="font-style:italic;color:var(--sage);font-size:.62em;display:inline-block;margin-top:10px">江南駅から1分、静かな9階。</span></h1>
+<p class="lead" style="margin:0;max-width:470px">フィラー・リフトアップ・肌治療は、診察・デザイン・施術までヤン・ジェヨン院長本人が担当。ちょうどいい量で、自然に見えること。それが私たちの唯一の基準です。</p>
+<div style="display:flex;gap:12px;flex-wrap:wrap"><a href="#contact" class="btn btn-p">無料カウンセリングを予約 →</a><a href="#results" class="btn btn-o">症例を見る</a></div>
 <div style="display:flex;flex-wrap:wrap;gap:10px">
 <span class="chip"><span style="color:#4285F4;font-weight:800">G</span> Google 4.9 ★ · 411</span>
 <span class="chip"><span style="width:18px;height:18px;border-radius:5px;background:#03C75A;color:#fff;font-size:11px;font-weight:800;display:inline-flex;align-items:center;justify-content:center">N</span> Naver 리뷰 [件数]</span>
 <span class="chip">英語・韓国語で相談可</span>
 </div>
 </div>
-<div>
-<div class="card" style="padding:12px;border-radius:24px;box-shadow:0 40px 80px -50px rgba(40,50,35,.45)">
-<div class="cmp">
-<img src="img/case1b.jpg" alt="施術前">
-<div class="after"><img src="img/case1a.jpg" alt="施術後"></div>
-<span class="tag b">BEFORE</span><span class="tag a">AFTER</span>
-<span class="bar"></span><span class="knob">‹ ›</span>
-<input type="range" min="0" max="100" value="50" aria-label="ドラッグで施術前後を比較：頬骨とフェイスライン">
+<div class="heroimg" style="position:relative;padding:0 0 40px 40px">
+<img src="img/hero-sage.jpg" alt="TONE's Clinic 施術" style="width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:28px;box-shadow:0 50px 90px -50px rgba(40,50,35,.5)">
+<a href="#menu" class="card" style="position:absolute;left:0;bottom:0;display:flex;align-items:center;gap:16px;padding:16px 22px 16px 16px;box-shadow:0 24px 50px -24px rgba(40,50,35,.45)">
+<span style="width:64px;height:64px;border-radius:14px;background:var(--sage);color:#fff;display:flex;align-items:center;justify-content:center;font-family:'Fraunces',serif;font-size:24px;flex:none">50%</span>
+<span><span style="display:block;font-size:11px;font-weight:700;letter-spacing:.12em;color:var(--sage)">12月限定・12/1–12/30</span><b style="display:block;font-size:17px;margin-top:4px">年末 Secret Shop</b><span style="font-size:13px;color:var(--mute)">8つの施術が最大 50% OFF →</span></span>
+</a>
+<div class="card float-r" style="position:absolute;right:-20px;top:36px;padding:16px 20px;box-shadow:0 24px 50px -24px rgba(40,50,35,.45)">
+<div style="font-size:11px;font-weight:700;letter-spacing:.14em;color:var(--sage)">クチコミ</div>
+<div style="display:flex;align-items:center;gap:10px;margin-top:8px"><span style="color:#4285F4;font-weight:800">G</span><span class="serif" style="font-size:24px">4.9</span><span style="color:#C8A24B">★</span></div>
+<div style="display:flex;align-items:center;gap:10px;margin-top:4px"><span style="width:18px;height:18px;border-radius:5px;background:#03C75A;color:#fff;font-size:11px;font-weight:800;display:inline-flex;align-items:center;justify-content:center">N</span><span class="serif" style="font-size:20px;color:#03A84E">[件數]</span></div>
 </div>
-<div style="display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 8px 4px">
-<span><span class="tag-s">フィラーデザイン</span> <b style="margin-left:6px">頬骨とフェイスライン</b></span>
-<span style="font-size:12px;color:var(--soft)">← ドラッグで比較 →</span>
-</div>
-</div>
+<div class="float-r" style="position:absolute;right:-20px;bottom:70px;width:120px;padding:6px;background:#fff;border-radius:18px;box-shadow:0 24px 50px -24px rgba(40,50,35,.45)"><img src="img/in1.jpg" alt="TONE's Clinic 江南駅店" style="width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:999px 999px 12px 12px"><div style="font-size:11px;font-weight:700;text-align:center;padding:6px 0 2px;color:var(--mute)">江南駅店 9F</div></div>
 </div>
 </div>
 </section>
